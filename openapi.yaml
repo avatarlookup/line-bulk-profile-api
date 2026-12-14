@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: AvatarLookup LINE avatar analysis API
-  version: '2026-11-30'
+  version: '2026-12-14'
   description: Official AvatarLookup contract for line_profile_batch.
   contact:
     url: https://avatarlookup.com/api-docs
@@ -14,7 +14,7 @@ x-products:
   name: LINE avatar analysis (bulk)
   mode: bulk
   input: phone
-  landing_page: https://avatarlookup.com/products/line_profile_batch
+  landing_page: https://avatarlookup.com/products/line_profile
   fields:
   - identifier
   - registered

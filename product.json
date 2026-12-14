@@ -31,7 +31,7 @@
       "name": "LINE avatar analysis (bulk)",
       "mode": "bulk",
       "input": "phone",
-      "landing_page": "https://avatarlookup.com/products/line_profile_batch",
+      "landing_page": "https://avatarlookup.com/products/line_profile",
       "fields": [
         "identifier",
         "registered",
@@ -53,5 +53,5 @@
   ],
   "pricing_url": "https://avatarlookup.com/pricing",
   "license": "MIT",
-  "last_reviewed": "2026-11-30"
+  "last_reviewed": "2026-12-14"
 }
